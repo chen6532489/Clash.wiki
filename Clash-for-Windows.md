@@ -1,6 +1,6 @@
 ## 准备工作：
 * Windows 64位 操作系统（支持WIN7及以上，不支持32位操作系统）
-## 教程使用：
+## 使用教程：
 1. 首先下载并解压ClashR.zip。 [点击这里下载](https://lanzous.com/ic6dm1e)
 2. 右键管理员运行`Clash for Windows.exe`文件。
 3. 保证`代理开关`处于关闭状态。
