@@ -1,1 +1,1 @@
-Welcome to the Clash wiki!
+请自行选择右侧相应的标签。
