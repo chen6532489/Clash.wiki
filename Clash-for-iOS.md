@@ -1,1 +1,13 @@
-1123
+## 准备工作：
+* iOS9.0以上的手机或平板
+## 使用教程：
+1. 请先[点击这里](https://www.pircsn.ml)获取`AppleID及密码`。（必须）
+2. 前往`App Store`搜索`Shadowrocket`并下载安装。（请不要下载错误。）
+3. 前往`不拘阁`首页，在最下面找到`一键导入 Shadowrocket 配置`。
+4. 单击选择节点，并打开上方的`开关按钮`。
+## 进阶教程：
+1. 配置去广告规则：
+
+   ① 先复制右侧的链接 > `https://raw.githubusercontent.com/h2y/Shadowrocket-ADBlock-Rules/master/sr_top500_banlist_ad.conf`
+
+   ②
