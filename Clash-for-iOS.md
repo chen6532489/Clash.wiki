@@ -11,3 +11,8 @@
   ① 先复制右侧的链接 > `https://raw.githubusercontent.com/h2y/Shadowrocket-ADBlock-Rules/master/sr_top500_banlist_ad.conf`
 
   ② 打开客户端的`配置` > `添加配置` > `下载`。点击`远程文件` > `使用配置`。更新为点击`本地文件` > `更新配置`。
+* 一键导入不成功时：
+
+  ① 前往`不拘阁`首页，在`便捷导入`中点击`复制 Shadowrocket 订阅链接`。
+
+  ② 打开客户端，点击右上角`➕`。类型选择第三个，在`URL`中粘贴订阅链接，最后点击`完成`。
