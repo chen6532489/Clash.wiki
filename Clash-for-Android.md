@@ -1,5 +1,3 @@
-还在准备中
-[下载](https://clo8ud.lanzous.com/ibe9kqf)
 ## 准备工作：
 * 安卓5.0以上操作系统
 ## 使用教程：
