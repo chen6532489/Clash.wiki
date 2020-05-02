@@ -1,7 +1,7 @@
 ## 准备工作：
 * Windows 64位 操作系统（支持WIN7及以上，不支持32位操作系统）
 ## 教程使用：
-1. 首先下载并解压ClashR.zip。 [点击这里下载](https://baidu.com)
+1. 首先下载并解压ClashR.zip。 [点击这里下载](https://lanzous.com/ic6dm1e)
 2. 右键管理员运行`Clash for Windows.exe`文件。
 3. 保证`代理开关`处于关闭状态。
 4. 前往`不拘阁`首页，在最下面找到`一键导入Clash文件配置`。
