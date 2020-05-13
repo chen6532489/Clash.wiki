@@ -1,6 +1,7 @@
 ## 准备工作：（二选一，根据自己电脑系统）
 * 下载64位软件  [Windows X64](https://lanzous.com/ick1v2b)
 * 下载32位软件  [Windows X32](https://lanzous.com/ick1utc)
+* [官方文档地址](https://qv2ray.github.io/getting-started/)
 ## 教程开始：（通用）
 1. 解压`Qv2ray.7z`，并运行`Qv2ray.exe`。
 2. 点击`插件`>`打开本地插件目录`，并将`SSR插件和Trojan插件`放入其中。
