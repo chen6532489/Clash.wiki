@@ -1,5 +1,6 @@
 ## 准备工作：
 * iOS9.0以上的手机或平板
+* [观看视频教程](https://pan.baidu.com/s/1dXtPdG5mEN594LmY4nnL0Q) （密码：9jrh）
 ## 使用教程：
 1. 请先[点击这里](https://www.pirsod.win)获取`AppleID及密码`。（必须）
 2. 前往`App Store`搜索`Shadowrocket`并下载安装。（请不要下载错误。）
