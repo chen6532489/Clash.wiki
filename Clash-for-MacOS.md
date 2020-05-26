@@ -2,7 +2,7 @@
 * 一台MacOS操作系统的电脑。（支持10.12以上系统）
 * [观看视频教程](https://pan.baidu.com/s/1YvMnABKBLvBeQ1qoIfEmPg) （密码：5d49）
 ## 使用教程：
-1. 下载并打开`ClashXR.dmg`文件，并按照提示操作。 [点击这里下载](https://clo8ud.lanzous.com/ib95sbe)
+1. 下载并打开`ClashXR.dmg`文件，并按照提示操作。 [点击这里下载](https://lanzous.com/id12jej)
 2. 在`启动台`中打开`ClashXR`客户端。
 3. 保持`设置为系统代理`为关闭状态。（没有勾选状态）
 4. 前往`不拘阁`首页，在最下面找到并点击`一键导入Clash文件配置`。
